@@ -1,0 +1,17 @@
+Title,List,Priority,Owner,Description
+Define TaskMate scope and team roles,Backlog,High,Both,Agree app features and 2-member professor exception
+Complete signed Team Contract,To Do,High,Member 1 + Member 2,"Fill identities, agree on rules and sign"
+Finalize Team TaskMate logo PDFs,To Do,High,Member 2,Confirm team name and design
+Set up GitHub repository,To Do,High,Both,Both members clone and make genuine commits
+Initialize Express MVC backend,To Do,High,Member 1,"Express app, routers and controllers"
+Create User & Task Mongoose models,To Do,High,Member 1,MongoDB schema and connection
+Implement JWT registration and login,To Do,High,Member 2,bcrypt and authentication middleware
+Implement user profile CRUD,To Do,Medium,Member 2,GET/PUT/DELETE /api/users/me
+Implement task CRUD with owner check,To Do,High,Member 1,Create/list/get/update/delete tasks
+Build React landing page and logo,To Do,High,Member 2,Landing page with site name and team logo
+Build login/register UI,To Do,Medium,Member 2,User flows connected to backend
+Build task dashboard UI,To Do,Medium,Both,"Task list, create, edit, delete, status"
+Test APIs in Postman,To Do,High,Both,Save genuine test evidence and status codes
+Prepare wireframes and design document,To Do,High,Member 1,"Design doc, diagrams, actual screenshots"
+Record two-slide presentation video,To Do,High,Both,"Both speak, show verified working app"
+Final QA and submission,To Do,High,Both,Clean ZIP and PDF/logo/videos links
