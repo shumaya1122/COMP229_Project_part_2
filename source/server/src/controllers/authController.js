@@ -13,7 +13,7 @@ export async function register(req, res, next) {
     if (typeof name !== 'string' || !name.trim() || name.trim().length > 80 || !isEmail(email) || typeof password !== 'string' || password.length < 8)
       return res.status(400).json({ message: 'Provide name, valid email, and a password of at least 8 characters' });
     const cleanedEmail = email.trim().toLowerCase();
-    if (await User.exists({ email: cleanedEmail })) return res.status(409).json({ message: 'Email is already in use' });
+    if (await User.exists({ email: cleanedEmail })) return res.status(409).json({ message: 'Email is already used' });
     const passwordHash = await bcrypt.hash(password, 12);
     const user = await User.create({ name: name.trim(), email: cleanedEmail, passwordHash });
     res.status(201).json({ token: signToken(user), user: publicUser(user) });
@@ -26,7 +26,7 @@ export async function login(req, res, next) {
     if (!isEmail(email) || typeof password !== 'string') return res.status(400).json({ message: 'Valid email and password are required' });
     const user = await User.findOne({ email: email.trim().toLowerCase() }).select('+passwordHash');
     if (!user || !(await bcrypt.compare(password, user.passwordHash)))
-      return res.status(401).json({ message: 'Invalid email or password' });
+      return res.status(401).json({ message: 'Invalid email ID or password' });
     res.json({ token: signToken(user), user: publicUser(user) });
   } catch (err) { next(err); }
 }

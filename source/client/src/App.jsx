@@ -24,7 +24,7 @@ function Landing({ onAuth }) {
         <div className="hero-copy">
           <div className="eyebrow"><Sparkles size={15}/> YOUR DAY, SIMPLIFIED</div>
           <h1>Less juggling.<br/>More <span>getting things done.</span></h1>
-          <p>From class assignments to everyday to-dos, keep what matters in one calm, organized place.</p>
+          <p>From class assignments to everyday todos, keep what matters in one organized place.</p>
           <div className="hero-actions"><button className="btn btn-primary" onClick={() => onAuth('register')}>Start organizing <ArrowRight size={18}/></button><a href="#how" className="watch-link">See how it works <ArrowRight size={16}/></a></div>
           <div className="hero-proof"><div className="proof-icon"><Check size={15}/></div> Create, track, and finish tasks in minutes</div>
         </div>
@@ -40,7 +40,7 @@ function Landing({ onAuth }) {
           </div>
           <div className="floating-complete"><div className="floating-icon"><Check size={17}/></div><div><strong>Looking good!</strong><small>One task at a time.</small></div></div>
           <div className="floating-star">✳</div>
-          <div className="preview-caption">Sample dashboard preview</div>
+          <div className="preview-caption">Dashboard preview</div>
         </div>
       </section>
       <section className="feature-section" id="how"><div className="container"><div className="section-label">SIMPLE BY DESIGN</div><h2>Everything you need.<br/><span>Nothing you don’t.</span></h2><div className="feature-grid"><div className="feature-card"><div className="feature-icon violet"><Plus size={23}/></div><h3>Capture it all</h3><p>Add assignments, errands, and deadlines before they slip your mind.</p></div><div className="feature-card"><div className="feature-icon mint"><CalendarDays size={23}/></div><h3>Stay on schedule</h3><p>Set due dates and priorities so you always know what comes next.</p></div><div className="feature-card"><div className="feature-icon peach"><CheckCircle2 size={23}/></div><h3>Celebrate progress</h3><p>Move tasks forward, mark them complete, and build momentum.</p></div></div></div></section>

@@ -54,7 +54,7 @@ export async function listTasks(req, res, next) {
 
 export async function getTask(req, res, next) {
   try {
-    if (!isValidId(req.params.id)) return res.status(400).json({ message: 'Invalid task ID' });
+    if (!isValidId(req.params.id)) return res.status(400).json({ message: 'Invalid Task ID' });
     const task = await Task.findOne({ _id: req.params.id, owner: req.user._id });
     if (!task) return res.status(404).json({ message: 'Task not found' });
     res.json({ task });
@@ -68,7 +68,7 @@ export async function updateTask(req, res, next) {
     const error = validateTask(req.body, true);
     if (error) return res.status(400).json({ message: error });
     const task = await Task.findOneAndUpdate({ _id: req.params.id, owner: req.user._id }, { $set: normalize(req.body) }, { new: true, runValidators: true });
-    if (!task) return res.status(404).json({ message: 'Task not found' });
+    if (!task) return res.status(404).json({ message: 'task not found' });
     res.json({ task });
   } catch (err) { next(err); }
 }
@@ -78,6 +78,6 @@ export async function deleteTask(req, res, next) {
     if (!isValidId(req.params.id)) return res.status(400).json({ message: 'Invalid task ID' });
     const task = await Task.findOneAndDelete({ _id: req.params.id, owner: req.user._id });
     if (!task) return res.status(404).json({ message: 'Task not found' });
-    res.json({ message: 'Task deleted' });
+    res.json({ message: 'Task is deleted' });
   } catch (err) { next(err); }
 }

@@ -36,6 +36,6 @@ export async function deleteProfile(req, res, next) {
   try {
     await Task.deleteMany({ owner: req.user._id });
     await User.deleteOne({ _id: req.user._id });
-    res.json({ message: 'Account and associated tasks deleted' });
+    res.json({ message: 'Account and associated tasks are deleted' });
   } catch (err) { next(err); }
 }
